@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Le Panier Gourmand — compositions gourmandes, box cadeaux et paniers festifs." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23315848'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23fff' font-family='Georgia' font-size='22'%3EPG%3C/text%3E%3C/svg%3E" />
+    <title>Le Panier Gourmand</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#accueil" aria-label="Le Panier Gourmand, accueil">
+        <span class="brand-mark">PG</span>
+        <span>Le Panier Gourmand</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Navigation principale">
+        <a href="#collections">Collections</a>
+        <a href="#histoire">Notre histoire</a>
+        <a href="#contact">Nous contacter</a>
+      </nav>
+      <a class="bag-link" href="#collections" aria-label="Voir les paniers">
+        <span>Panier</span>
+        <span class="bag-count">0</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil">
+        <div class="hero-copy">
+          <p class="eyebrow">L'art d'offrir autrement</p>
+          <h1>Des douceurs à<br /><em>partager</em></h1>
+          <p class="hero-text">Des produits soigneusement sélectionnés, assemblés avec goût pour transformer chaque occasion en souvenir précieux.</p>
+          <a class="button" href="#collections">Découvrir la collection <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Panier gourmand garni">
+          <div class="arch">
+            <img src="assets/hero-basket.svg" alt="Panier gourmand garni de fruits et produits fins" />
+          </div>
+          <div class="seal" aria-hidden="true">
+            <span>Fait avec</span>
+            <strong>Amour</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="collections" id="collections">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Nos créations</p>
+            <h2>Choisissez votre moment</h2>
+          </div>
+          <p>Des compositions élégantes pour les grandes occasions comme pour les petites attentions.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <img src="assets/chocolate.svg" alt="Chocolats fins" />
+            <div class="card-body">
+              <p class="card-label">Douceur</p>
+              <h3>Le panier chocolat</h3>
+              <p>Pralines, tablettes artisanales et biscuits au cacao.</p>
+              <button class="card-button" type="button" data-product="Le panier chocolat">Ajouter <span>— 48 €</span></button>
+            </div>
+          </article>
+          <article class="card featured">
+            <img src="assets/brunch.svg" alt="Café et viennoiseries" />
+            <div class="card-body">
+              <p class="card-label">Petit-déjeuner</p>
+              <h3>Le brunch parfait</h3>
+              <p>Café torréfié, confitures maison et biscuits croustillants.</p>
+              <button class="card-button" type="button" data-product="Le brunch parfait">Ajouter <span>— 42 €</span></button>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/terroir.svg" alt="Sélection de produits méditerranéens" />
+            <div class="card-body">
+              <p class="card-label">Apéritif</p>
+              <h3>L'instant terroir</h3>
+              <p>Tapenades, crackers, miel et spécialités du sud.</p>
+              <button class="card-button" type="button" data-product="L'instant terroir">Ajouter <span>— 55 €</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="histoire">
+        <div class="story-image">
+          <img src="assets/story-market.svg" alt="Produits locaux disposés dans un marché" />
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Notre histoire</p>
+          <h2>Le goût du beau,<br />le bonheur de donner</h2>
+          <p>Nous partons à la rencontre de producteurs passionnés et réunissons leurs meilleurs produits dans des créations uniques. Chaque panier est préparé à la main, avec soin et intention.</p>
+          <a class="text-link" href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Une occasion spéciale ?</p>
+          <h2>Créons ensemble<br />votre panier sur mesure</h2>
+        </div>
+        <a class="button light" href="mailto:bonjour@lepaniergourmand.fr">Nous écrire <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#accueil">
+        <span class="brand-mark">PG</span>
+        <span>Le Panier Gourmand</span>
+      </a>
+      <p>© 2026 Le Panier Gourmand</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Mentions légales</a>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

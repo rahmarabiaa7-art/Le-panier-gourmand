@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 950">
+  <rect width="800" height="950" fill="#dfe8d7"/>
+  <circle cx="620" cy="170" r="110" fill="#edf1e8"/>
+  <path d="M130 760c40-250 130-390 270-390s230 140 270 390" fill="#f7f1df"/>
+  <ellipse cx="400" cy="730" rx="270" ry="95" fill="#b7834d"/>
+  <ellipse cx="400" cy="706" rx="270" ry="95" fill="#d5a66d"/>
+  <path d="M185 690c25 170 95 180 215 180s190-10 215-180" fill="none" stroke="#99683d" stroke-width="28"/>
+  <path d="M262 690c18 55 66 94 138 94s120-39 138-94" fill="none" stroke="#8c6137" stroke-width="16"/>
+  <rect x="270" y="360" width="260" height="270" rx="12" fill="#315848"/>
+  <rect x="300" y="390" width="200" height="210" rx="8" fill="#f7f1df"/>
+  <circle cx="400" cy="485" r="62" fill="#c7a96b"/>
+  <path d="M350 485h100M400 435v100" stroke="#315848" stroke-width="12"/>
+  <circle cx="260" cy="420" r="72" fill="#cf6f54"/>
+  <circle cx="540" cy="420" r="72" fill="#d7ad60"/>
+  <circle cx="206" cy="350" r="55" fill="#75915f"/>
+  <circle cx="590" cy="350" r="58" fill="#789c62"/>
+  <text x="400" y="900" text-anchor="middle" fill="#315848" font-family="Georgia" font-size="38">Le Panier Gourmand</text>
+</svg>
